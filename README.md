@@ -14,7 +14,7 @@ Conexao Escola é um aplicativo Android desenvolvido para auxiliar os alunos ou 
 
 *   **Kotlin:** Linguagem de programação principal para o desenvolvimento Android.
 *   **Jetpack Compose:** Toolkit de UI moderno do Android para construir interfaces de usuário nativas.
-*   **Supabase:** Backend como serviço para autenticação e banco de dados em tempo real.
+*   **Firebase** Backend como serviço para autenticação e banco de dados em tempo real.
 *   **Android Studio:** Ambiente de desenvolvimento integrado (IDE) para o desenvolvimento de aplicativos Android.
 
     
